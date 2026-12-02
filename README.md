@@ -2,7 +2,9 @@
 
 ## 1. Overview
 
-SUNDIALS is an open-source family of numerical solver packages developed at Lawrence Livermore National Laboratory (LLNL) and distributed under a BSD-style license. Its purpose is to provide robust, production-quality time integrators and nonlinear solvers that can be embedded in larger simulation codes, and that scale from a laptop to large distributed-memory and GPU-accelerated supercomputers.
+[SUNDIALS](https://computing.llnl.gov/projects/sundials) is an open-source family of numerical solver packages developed at Lawrence Livermore National Laboratory (LLNL) and distributed under a BSD-style license. Its purpose is to provide robust, production-quality time integrators and nonlinear solvers that can be embedded in larger simulation codes, and that scale from a laptop to large distributed-memory and GPU-accelerated supercomputers.
+
+[SUNDIALS on GitHub](https://github.com/llnl/sundials)
 
 The suite addresses three closely related mathematical problem classes:
 
